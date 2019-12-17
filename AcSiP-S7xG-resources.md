@@ -11,7 +11,7 @@
     * [TTGO T-Motion Power-on Self Test (Arduino sketch)](https://github.com/lyusupov/POST_S76G)
     * [SoftRF Dongle Edition](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition)
     * [Port of Dragino LGT-92 firmware for TTGO T-Motion](https://github.com/lyusupov/STM32CubeExpansion_LRWAN_V1.1.4) <sup>1</sup>
-    * [How to run RAK7200 firmware on TTGO-T Motion](https://github.com/lyusupov/POST_S76G/wiki/How-to-run-RAK7200-firmware-on-TTGO-T-Motion)
+    * [How to run RAK7200 firmware on TTGO T-Motion](https://github.com/lyusupov/POST_S76G/wiki/How-to-run-RAK7200-firmware-on-TTGO-T-Motion)
 
 * Firmware tools
     * [STM32CubeProg](https://www.st.com/en/development-tools/stm32cubeprog.html)
