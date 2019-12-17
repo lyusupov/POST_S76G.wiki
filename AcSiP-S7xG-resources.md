@@ -9,15 +9,22 @@
 * Firmware
     * [Factory](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/STM32/S76G/factory)
     * [TTGO T-Motion Power-on Self Test (Arduino sketch)](https://github.com/lyusupov/POST_S76G)
-    * [SoftRF Dongle Edition](https://github.com/lyusupov/SoftRF)
-    * [Port of Dragino LGT-92 firmware for TTGO T-Motion](https://github.com/lyusupov/STM32CubeExpansion_LRWAN_V1.1.4)
-    * [RAK 7200 tracker](https://downloads.rakwireless.com/en/LoRa/RAK7200-Tracker/Firmware/)
+    * [SoftRF Dongle Edition](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition)
+    * [Port of Dragino LGT-92 firmware for TTGO T-Motion](https://github.com/lyusupov/STM32CubeExpansion_LRWAN_V1.1.4) <sup>1</sup>
+    * [How to run RAK7200 firmware on TTGO-T Motion](https://github.com/lyusupov/POST_S76G/wiki/How-to-run-RAK7200-firmware-on-TTGO-T-Motion)
+
+* Firmware tools
+    * [STM32CubeProg](https://www.st.com/en/development-tools/stm32cubeprog.html)
+    * [DfuSe Demo](https://www.st.com/en/development-tools/stsw-stm32080.html#overview)
+    * [dfu-util](http://dfu-util.sourceforge.net/) ( [tips for Windows 64-bit](https://www.hanselman.com/blog/HowToFixDfuutilSTMWinUSBZadigBootloadersAndOtherFirmwareFlashingIssuesOnWindows.aspx) ) 
 
 * Libraries
     * [Arduino library for genuine S7xG commands set](https://github.com/lewisxhe/S7xG_Library)
     * One more [Arduino S7XG Library](https://github.com/xoseperez/s7xg)
     * [few application examples for S76**S**](https://github.com/pinyadaj/Lib_ACSip-S76s)
     * [one more library for S76**S**](https://github.com/iDemoLive/CAT-Lora-libraries)
+
+<sup>1</sup> - this firmware development has "_work in progress_" status
 
 ## Forums
 
