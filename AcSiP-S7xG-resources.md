@@ -1,17 +1,27 @@
 ## Hardware
 
-* [TTGO T-Motion](https://twitter.com/lilygo9/status/1189494231003324416)
-* [AcSiP S76GXB Developer Kit](https://techship.com/products/acsip-s76gxb-developer-kit/)
-* [RAK 7200 tracker](https://store.rakwireless.com/products/rak7200-lora-tracker)
+* Products
+    * [LilyGO&#174; & SoftRF **T-Motion**](https://twitter.com/lilygo9/status/1189494231003324416) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+    * [AcSiP S76GXB Developer Kit](https://techship.com/products/acsip-s76gxb-developer-kit/)
+    * [RAK 7200 tracker](https://store.rakwireless.com/products/rak7200-lora-tracker)
+
+* Components
+    * STM32L073RZ [overview](https://www.st.com/en/microcontrollers-microprocessors/stm32l073rz.html)
+    * Semtech SX1276 [overview](https://www.semtech.com/products/wireless-rf/lora-transceivers/sx1276)
+    * Sony CXD5603GF [specs](https://www.sony-semicon.co.jp/e/products/lsi/gps/product.html) , [commands set](https://developer.sony.com/develop/spresense/developer-tools/get-started-using-nuttx/nuttx-developer-guide#_application_examples)
+
+* Designs
+    * [S76G Application Note](https://github.com/Xinyuan-LilyGO/TTGO-T-Watch/files/3567409/S76G.Application.Note_Ver.C_20190403.pdf)
+    * NUCLEO-L073RZ [schematics](https://www.st.com/en/evaluation-tools/nucleo-l073rz.html#resource)
 
 ## Software
 
 * Firmware
     * [Factory](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/STM32/S76G/factory)
-    * [TTGO T-Motion Power-on Self Test (Arduino sketch)](https://github.com/lyusupov/POST_S76G)
-    * [SoftRF Dongle Edition](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition)
+    * [TTGO T-Motion Power-on Self Test (Arduino sketch)](https://github.com/lyusupov/POST_S76G) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+    * [SoftRF Dongle Edition](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
     * [Port of Dragino LGT-92 firmware for TTGO T-Motion](https://github.com/lyusupov/STM32CubeExpansion_LRWAN_V1.1.4) <sup>1</sup>
-    * [How to run RAK7200 firmware on TTGO T-Motion](https://github.com/lyusupov/POST_S76G/wiki/How-to-run-RAK7200-firmware-on-TTGO-T-Motion)
+    * [How to run RAK7200 firmware on TTGO T-Motion](https://github.com/lyusupov/POST_S76G/wiki/How-to-run-RAK7200-firmware-on-TTGO-T-Motion) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
 
 * Firmware tools
     * [STM32CubeProg](https://www.st.com/en/development-tools/stm32cubeprog.html)
