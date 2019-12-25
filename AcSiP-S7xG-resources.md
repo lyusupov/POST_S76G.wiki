@@ -1,7 +1,7 @@
 ## Hardware
 
 * [TTGO T-Motion](https://twitter.com/lilygo9/status/1189494231003324416)
-* [AcSIP S76GXB Developer Kit](https://techship.com/products/acsip-s76gxb-developer-kit/)
+* [AcSiP S76GXB Developer Kit](https://techship.com/products/acsip-s76gxb-developer-kit/)
 * [RAK 7200 tracker](https://store.rakwireless.com/products/rak7200-lora-tracker)
 
 ## Software
@@ -17,6 +17,10 @@
     * [STM32CubeProg](https://www.st.com/en/development-tools/stm32cubeprog.html)
     * [DfuSe Demo](https://www.st.com/en/development-tools/stsw-stm32080.html#overview)
     * [dfu-util](http://dfu-util.sourceforge.net/) ( [tips for Windows 64-bit](https://www.hanselman.com/blog/HowToFixDfuutilSTMWinUSBZadigBootloadersAndOtherFirmwareFlashingIssuesOnWindows.aspx) ) 
+
+* AcSiP SDK
+    * [S7x**G**](https://github.com/lyusupov/POST_S76G/tree/master/extras/SDK) (ZIP)
+    * [S7xS](https://github.com/leotseng1977/s7678s_ping_pong_sdk)
 
 * Libraries
     * [Arduino library for genuine S7xG commands set](https://github.com/lewisxhe/S7xG_Library)
