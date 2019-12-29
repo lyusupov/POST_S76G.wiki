@@ -28,6 +28,9 @@
     * [DfuSe Demo](https://www.st.com/en/development-tools/stsw-stm32080.html#overview)
     * [dfu-util](http://dfu-util.sourceforge.net/) ( [tips for Windows 64-bit](https://www.hanselman.com/blog/HowToFixDfuutilSTMWinUSBZadigBootloadersAndOtherFirmwareFlashingIssuesOnWindows.aspx) ) 
 
+* Compiler and runtime
+    * [MicroPython](http://micropython.org/stm32/) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+
 * AcSiP SDK
     * [S7x**G**](https://github.com/lyusupov/POST_S76G/tree/master/extras/SDK) (ZIP)
     * [S7xS](https://github.com/leotseng1977/s7678s_ping_pong_sdk)
