@@ -6,7 +6,7 @@
     * [RAK 7200 tracker](https://store.rakwireless.com/products/rak7200-lora-tracker)
 
 * Components
-    * STM32L073RZ [overview](https://www.st.com/en/microcontrollers-microprocessors/stm32l073rz.html)
+    * STM32L073RZ [overview](https://www.st.com/en/microcontrollers-microprocessors/stm32l073rz.html) , [unofficial](http://stefanfrings.de/stm32/stm32l0.html) (DE) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
     * Semtech SX1276 [overview](https://www.semtech.com/products/wireless-rf/lora-transceivers/sx1276)
     * Sony CXD5603GF [specs](https://www.sony-semicon.co.jp/e/products/lsi/gps/product.html) , [commands set](https://developer.sony.com/develop/spresense/developer-tools/get-started-using-nuttx/nuttx-developer-guide#_application_examples)
 
