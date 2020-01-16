@@ -1,7 +1,7 @@
 ## Hardware
 
 * Products
-    * [TTGO T-Motion](http://www.lilygo.cn/claprod_view.aspx?Id=1250) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+    * [TTGO T-Motion](http://www.lilygo.cn/prod_view.aspx?Id=1249) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
     * [AcSiP S76GXB Developer Kit](https://techship.com/products/acsip-s76gxb-developer-kit/)
     * [RAK 7200 tracker](https://store.rakwireless.com/products/rak7200-lora-tracker)
 
