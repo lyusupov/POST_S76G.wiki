@@ -12,8 +12,8 @@ However, it operates nicely over PA9/PA10 UART pins:
 To proceed with further steps you need to connect your T-Motion with a USB-Serial adapter and install all drivers necessary. 
 
 1. Take most recent RAK7200 bootloader and firmware binaries from [this location](https://downloads.rakwireless.com/en/LoRa/RAK7200-Tracker/Firmware/)
-2. Follow [these RAK instructions](https://doc.rakwireless.com/quick-start/rak7200-lora-tracker/burning-the-bootloader) and put serial bootloader into T-Motion's flash memory
-3. Then proceed with [these instructions](https://doc.rakwireless.com/quick-start/rak7200-lora-tracker/upgrading-the-firmware) to install the RAK 7200 firmware itself
+2. Follow [these RAK instructions](https://doc.rakwireless.com/rak7200-lora---tracker/burning-the-bootloader) and put serial bootloader into T-Motion's flash memory
+3. Then proceed with [these instructions](https://doc.rakwireless.com/rak7200-lora---tracker/upgrading-the-firmware) to install the RAK 7200 firmware itself
 
 Once the process is complete, the T-Motion is able to successfully boot the RAK firmware for 7200 LoRaWAN tracker:<br>
 
