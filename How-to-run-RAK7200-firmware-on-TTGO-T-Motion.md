@@ -19,7 +19,7 @@ Once the process is complete, the T-Motion is able to successfully boot the RAK 
 
 ![](https://github.com/lyusupov/POST_S76G/raw/master/documents/images/t-motion-6.jpg)
 
-It also known to work nicely with genuine [RAK SERIAL PORT TOOL](https://downloads.rakwireless.com/en/LoRa/Tools/) as well:
+It is also known to work nicely with genuine [RAK SERIAL PORT TOOL](https://downloads.rakwireless.com/en/LoRa/Tools/) as well:
 
 ![](https://github.com/lyusupov/POST_S76G/raw/master/documents/images/rak7200-1.JPG)
 
