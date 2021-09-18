@@ -1,6 +1,7 @@
 ## Hardware
 
 * Products
+    * [LilyGO&#174; T-Impulse](https://s.click.aliexpress.com/e/_AVK1N4) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
     * [TTGO T-Motion](http://www.lilygo.cn/prod_view.aspx?Id=1254) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
     * [AcSiP S76GXB Developer Kit](https://techship.com/products/acsip-s76gxb-developer-kit/)
     * [RAK 7200 tracker](https://store.rakwireless.com/products/rak7200-lora-tracker)
@@ -12,14 +13,14 @@
 
 * Designs
     * [S76G Application Note](https://github.com/Xinyuan-LilyGO/TTGO-T-Watch/files/3567409/S76G.Application.Note_Ver.C_20190403.pdf)
-    * TTGO T-Motion [schematics](https://github.com/Xinyuan-LilyGO/LilyGO-T-Beam/blob/master/schematic/T-Motion.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/new-icon.jpg)
+    * TTGO T-Motion [schematics](https://github.com/Xinyuan-LilyGO/LilyGO-T-Beam/blob/master/schematic/T-Motion.pdf) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
     * NUCLEO-L073RZ [schematics](https://www.st.com/en/evaluation-tools/nucleo-l073rz.html#resource)
 
 ## Software
 
 * Firmware
     * [Factory](https://github.com/lyusupov/SoftRF/tree/master/software/firmware/binaries/STM32/S76G/factory)
-    * [TTGO T-Motion Power-on Self Test (Arduino sketch)](https://github.com/lyusupov/POST_S76G) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
+    * [TTGO T-Motion and  T-Impulse Power-on Self Test (Arduino sketch)](https://github.com/lyusupov/POST_S76G) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
     * [SoftRF Dongle Edition](https://github.com/lyusupov/SoftRF/wiki/Dongle-Edition) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
     * [TTN Mapper](https://github.com/lyusupov/ttgo-tmotion-ttn-tracker) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
     * [A GNSS and LoRa demo sketch for PlatformIO](https://github.com/lewisxhe/Acsip-S7XG_GPS-speedometer). Created by [Lewis He](https://github.com/lewisxhe) ![](https://github.com/lyusupov/SoftRF/raw/master/documents/images/hot_icon.jpg)
